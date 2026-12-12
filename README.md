@@ -20,7 +20,3 @@ ipuclari/
 - Seri bölümleri `seriler/<seri>/<bölüm-no>-<kisa-ad>/` altında durur. Her bölüm kendi başına çalışır; bir önceki bölümün kodunu da içerir.
 - Tek yazılık ipuçlarının örnekleri `ipuclari/<kisa-ad>/` altında durur.
 - Her klasörde nasıl çalıştırılacağını anlatan kısa bir `README.md` bulunur.
-
-## Lisans
-
-Örnekler eğitim amaçlıdır; kendi projelerinizde serbestçe kullanabilirsiniz.
