@@ -1,0 +1,57 @@
+// Hem sitede hem düzenleyicide yüklenir.
+.wp-block-egitim-bilgi-kutusu {
+	--kutu-renk: #2563eb;
+	--kutu-zemin: #eff6ff;
+
+	position: relative;
+	padding: 1rem 1.25rem;
+	border-left: 4px solid var(--kutu-renk);
+	border-radius: 6px;
+	background: var(--kutu-zemin);
+
+	&.is-style-uyari {
+		--kutu-renk: #d97706;
+		--kutu-zemin: #fffbeb;
+	}
+
+	&.is-style-basari {
+		--kutu-renk: #16a34a;
+		--kutu-zemin: #f0fdf4;
+	}
+
+	&.has-icon {
+		padding-left: 3rem;
+
+		&::before {
+			content: "i";
+			position: absolute;
+			top: 1rem;
+			left: 1rem;
+			width: 1.25rem;
+			height: 1.25rem;
+			border-radius: 50%;
+			background: var(--kutu-renk);
+			color: #fff;
+			font: 700 0.8rem/1.25rem serif;
+			text-align: center;
+		}
+	}
+
+	&.has-icon.is-style-uyari::before {
+		content: "!";
+	}
+
+	&.has-icon.is-style-basari::before {
+		content: "✓";
+	}
+}
+
+.wp-block-egitim-bilgi-kutusu__baslik {
+	margin: 0 0 0.25rem;
+	color: var(--kutu-renk);
+	font-weight: 700;
+}
+
+.wp-block-egitim-bilgi-kutusu__icerik {
+	margin: 0;
+}

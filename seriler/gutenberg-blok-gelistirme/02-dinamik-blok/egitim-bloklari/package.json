@@ -1,0 +1,21 @@
+{
+  "name": "egitim-bloklari",
+  "version": "0.2.0",
+  "private": true,
+  "description": "ertyazilim.com Gutenberg eğitim serisinin örnek eklentisi",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:css": "wp-scripts lint-style \"src/**/*.scss\""
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^37.3.0"
+  },
+  "dependencies": {
+    "@wordpress/block-editor": "^20.2.0",
+    "@wordpress/blocks": "^17.3.0",
+    "@wordpress/components": "^45.1.0",
+    "@wordpress/i18n": "^7.3.0"
+  }
+}

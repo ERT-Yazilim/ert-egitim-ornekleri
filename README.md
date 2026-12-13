@@ -14,6 +14,9 @@ seriler/
     01-kurulum/
     02-lisans-sistemi/
     03-qr-menu/
+  gutenberg-blok-gelistirme/
+    01-ilk-blok/
+    02-dinamik-blok/
 ipuclari/
   wordpress-kritik-hata/
 ```

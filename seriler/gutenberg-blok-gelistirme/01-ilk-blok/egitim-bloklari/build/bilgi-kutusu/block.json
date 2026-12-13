@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "egitim/bilgi-kutusu",
+  "version": "0.1.0",
+  "title": "Bilgi Kutusu",
+  "category": "text",
+  "icon": "info-outline",
+  "description": "Başlıklı, renkli bir not, uyarı ya da ipucu kutusu.",
+  "keywords": [
+    "not",
+    "uyarı",
+    "ipucu",
+    "callout"
+  ],
+  "textdomain": "egitim-bloklari",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "source": "html",
+      "selector": ".wp-block-egitim-bilgi-kutusu__baslik"
+    },
+    "content": {
+      "type": "string",
+      "source": "html",
+      "selector": ".wp-block-egitim-bilgi-kutusu__icerik"
+    },
+    "showIcon": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "styles": [
+    {
+      "name": "bilgi",
+      "label": "Bilgi",
+      "isDefault": true
+    },
+    {
+      "name": "uyari",
+      "label": "Uyarı"
+    },
+    {
+      "name": "basari",
+      "label": "Başarı"
+    }
+  ],
+  "supports": {
+    "html": false,
+    "spacing": {
+      "margin": true
+    }
+  },
+  "example": {
+    "attributes": {
+      "title": "Biliyor muydunuz?",
+      "content": "Bu kutu tek bir block.json dosyasıyla tanımlandı."
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
