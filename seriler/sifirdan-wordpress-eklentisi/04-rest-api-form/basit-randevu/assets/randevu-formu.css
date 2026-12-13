@@ -1,0 +1,6 @@
+.basit-randevu-formu label { display: block; font-weight: 600; margin-bottom: 4px; }
+.basit-randevu-formu input,
+.basit-randevu-formu select { width: 100%; max-width: 360px; padding: 8px; box-sizing: border-box; }
+.basit-randevu-formu .br-bal-kupu { position: absolute; left: -9999px; }
+.basit-randevu-formu .br-mesaj { font-weight: 600; color: #1a7f37; }
+.basit-randevu-formu .br-mesaj.br-hata { color: #b42318; }
