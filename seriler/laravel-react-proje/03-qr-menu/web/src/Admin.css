@@ -1,0 +1,23 @@
+.admin { max-width: 880px; margin: 0 auto; padding: 16px; font-family: system-ui, sans-serif; }
+.admin header, .admin .row { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.admin input, .admin select, .admin button { padding: 8px; font: inherit; }
+.login form { display: grid; gap: 8px; max-width: 320px; }
+.item-form { display: grid; grid-template-columns: 1fr 1fr 2fr 120px auto; gap: 8px; margin: 12px 0; }
+.category ul { list-style: none; padding: 0; }
+.category li { display: grid; grid-template-columns: 1fr 110px 100px 50px; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid #eee; }
+.category li.sold-out span { color: #999; text-decoration: line-through; }
+.link { background: none; border: 0; color: #b42318; cursor: pointer; font-size: 0.85em; }
+.qr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; }
+.qr-grid figure { margin: 0; padding: 12px; border: 1px dashed #bbb; text-align: center; break-inside: avoid; }
+.qr-grid img { width: 100%; max-width: 220px; }
+.error { color: #b42318; }
+
+@media (max-width: 700px) {
+  .item-form { grid-template-columns: 1fr; }
+}
+
+/* Yazdırırken yalnız QR kodları kalsın. */
+@media print {
+  .no-print { display: none !important; }
+  .admin { max-width: none; padding: 0; }
+}

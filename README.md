@@ -12,7 +12,8 @@ seriler/
     ...
   laravel-react-proje/
     01-kurulum/
-    ...
+    02-lisans-sistemi/
+    03-qr-menu/
 ipuclari/
   wordpress-kritik-hata/
 ```

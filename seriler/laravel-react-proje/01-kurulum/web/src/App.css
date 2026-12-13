@@ -1,0 +1,7 @@
+.app { max-width: 480px; margin: 40px auto; padding: 0 16px; font-family: system-ui, sans-serif; }
+.add { display: flex; gap: 8px; margin-bottom: 16px; }
+.add input { flex: 1; padding: 8px; }
+.error { color: #b42318; }
+.tasks { list-style: none; padding: 0; }
+.tasks li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #eee; }
+.tasks li.done label { text-decoration: line-through; color: #888; }
