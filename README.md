@@ -17,6 +17,10 @@ seriler/
   gutenberg-blok-gelistirme/
     01-ilk-blok/
     02-dinamik-blok/
+  cok-kiracili-saas/
+    01-kiraci-ayrimi/
+    02-abonelik/
+    03-kuyruklar/
 ipuclari/
   wordpress-kritik-hata/
 ```
