@@ -21,10 +21,8 @@ seriler/
     01-kiraci-ayrimi/
     02-abonelik/
     03-kuyruklar/
-ipuclari/
-  wordpress-kritik-hata/
 ```
 
 - Seri bölümleri `seriler/<seri>/<bölüm-no>-<kisa-ad>/` altında durur. Her bölüm kendi başına çalışır; bir önceki bölümün kodunu da içerir.
-- Tek yazılık ipuçlarının örnekleri `ipuclari/<kisa-ad>/` altında durur.
+- Tek yazılık ipuçlarının örneği olursa `ipuclari/<kisa-ad>/` altına konur.
 - Her klasörde nasıl çalıştırılacağını anlatan kısa bir `README.md` bulunur.
