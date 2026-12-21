@@ -1,6 +1,6 @@
 # ERT Yazılım eğitim örnekleri
 
-[ertyazilim.com](https://ertyazilim.com) eğitimlerindeki örnek kodlar. Her eğitimin "Örnek kodlar" bağlantısı bu depodaki ilgili klasöre gider.
+[ertyazilim.com](https://www.ertyazilim.com) eğitimlerindeki örnek kodlar. Her eğitimin "Örnek kodlar" bağlantısı bu depodaki ilgili klasöre gider.
 
 ## Klasör düzeni
 

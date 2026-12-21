@@ -56,7 +56,7 @@ final class Basit_Randevu {
 	 * @return string[]
 	 */
 	public function action_links( $links ) {
-		$links[] = '<a href="https://ertyazilim.com" target="_blank" rel="noopener">' . esc_html__( 'Belgeler', 'basit-randevu' ) . '</a>';
+		$links[] = '<a href="https://www.ertyazilim.com" target="_blank" rel="noopener">' . esc_html__( 'Belgeler', 'basit-randevu' ) . '</a>';
 		return $links;
 	}
 }

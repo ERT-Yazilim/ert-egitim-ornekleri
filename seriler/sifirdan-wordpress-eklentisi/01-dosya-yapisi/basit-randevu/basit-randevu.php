@@ -7,7 +7,7 @@
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            ERT Yazılım
- * Author URI:        https://ertyazilim.com
+ * Author URI:        https://www.ertyazilim.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       basit-randevu
