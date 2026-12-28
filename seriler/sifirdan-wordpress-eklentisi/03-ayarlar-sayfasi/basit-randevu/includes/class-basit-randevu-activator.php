@@ -32,7 +32,10 @@ class Basit_Randevu_Activator {
 	 * Veriler burada silinmez; kullanıcı eklentiyi yeniden açabilir.
 	 */
 	public static function deactivate() {
-		// Yazı türümüzün bağlantı kurallarını temizle.
+		// Yazı türü bu istekte hâlâ kayıtlı. Önce kaydını silmezsek
+		// flush_rewrite_rules() onun kurallarını yeniden yazar.
+		unregister_taxonomy( Basit_Randevu_Post_Type::TAXONOMY );
+		unregister_post_type( Basit_Randevu_Post_Type::POST_TYPE );
 		flush_rewrite_rules();
 	}
 }
